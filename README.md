@@ -18,7 +18,7 @@ it says kept in a single typed file.
 ![Strict CSP](https://img.shields.io/badge/CSP-strict-1a7f5a)
 ![No trackers](https://img.shields.io/badge/trackers-none-555)
 
-### [Open the site →](https://aathi.online)
+### [Open the site →](https://aathi.site)
 
 </div>
 
@@ -82,7 +82,7 @@ it says kept in a single typed file.
  frontend/src/data/profile.ts ──► React components ──► Vite build ──► frontend/dist
  frontend/site.config.ts ───────► canonical + Open Graph tags, robots.txt, sitemap.xml
                                                                          │
- git push main ──► GitHub ──► Cloudflare Pages builds and deploys ───────┴──► aathi.online
+ git push main ──► GitHub ──► Cloudflare Pages builds and deploys ───────┴──► aathi.site
 ```
 
 - **One file of content.** Every role, project, skill and certificate lives in
@@ -173,4 +173,4 @@ docs/
 
 [aathishwar885@gmail.com](mailto:aathishwar885@gmail.com) ·
 [LinkedIn](https://www.linkedin.com/in/aathishwar-v/) ·
-[GitHub](https://github.com/Aathishwar) · or the form on [the site](https://aathi.online).
+[GitHub](https://github.com/Aathishwar) · or the form on [the site](https://aathi.site).

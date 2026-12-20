@@ -141,7 +141,7 @@ export const projects: Project[] = [
     tags: ["PWA", "React Native (Expo)", "Android APK", "PostgreSQL", "GitHub Actions"],
     groups: ["Web & mobile"],
     status: "live",
-    live: "https://spendo.aathi.online",
+    live: "https://spendo.aathi.site",
   },
   {
     title: "Local web-automation agent",
